@@ -1,5 +1,8 @@
 # **WEATHER STATION**
 ![Estacion meteorologica](https://image.ibb.co/kBMBTR/estacion.png)
+## Descripción del producto
+Esta estación meteorológica de bajo costo para permite al usuario estar enterado sobre las condiciones climáticas del ambiente en una determinada zona geográfica en tiempo real. Está desarrollada principalmente para la instalación en cultivos agrícola y así monitorizar las condiciones climáticas para tomar decisiones sobre el cultivo.
+
 ## Introducción
 Este proyecto tiene como finalidad medir y permitir el control de diferentes variables físicas: temperatura, presión, humedad. Con la finalidad de hacer un sistema que permita prever las condiciones meteorológicas para el uso en diferentes ámbitos como lo son: la agricultura, meteorología, entre otros. La principal diferencia con los sistemas actuales esta en la posibilidad de subir estos datos a un servidor en el cual ya no sea necesario pasar a recoger los datos manualmente.
 ## Comunicación
