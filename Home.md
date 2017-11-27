@@ -15,4 +15,8 @@ Gracias al chip OMEGA2 con el que cuenta la estación, es posible el intercambio
 La estación meteorológica utiliza una serie de sensores para tomar datos de las diferentes variables.
 - Temperatura: Se utiliza el sensor BME280, este sensor funciona con protocolo SPI e I2C y mide tanto la temperatura, humedad y presión atmosférica.
 - Radiación: Dado que la idea principal del proyecto es hacer una estación meteorológica de bajo costo, pero debido a los altos costos en los sensores que miden la radiación, se va a utilizar una celda fotovoltaica. A partir de la corriente generada por la celda en corto circuito, se puede obtener una buena estimación de la radiación con un error inferior al 5% en comparación con los datos obtenidos con un piranometro.
-- Velocidad del viento: La velocidad del viento se mide con un encoder conectado por medio de un eje a una veleta que gira con el viento. Con el encoder se cuentan los pulsos y apartir de este dato se obtiene la velocidad a la cual gira el eje para posteriormente hacer una conversión a velocidad lineal y obtener el nuestra variable deseada.
+- Velocidad del viento: La velocidad del viento se mide con un encoder conectado por medio de un eje a una veleta que gira con el viento. Con el encoder se cuentan los pulsos y a partir de este dato se obtiene la velocidad a la cual gira el eje para posteriormente hacer una conversión a velocidad lineal y obtener el nuestra variable deseada.
+### Comunicación con el servidor
+![](https://image.ibb.co/bXnUXm/how_ELKworks.png)
+### Comunicación con los sensores
+![](https://image.ibb.co/iZ2rdR/SPI.png)
