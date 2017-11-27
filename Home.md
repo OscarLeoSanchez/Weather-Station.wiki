@@ -18,5 +18,10 @@ La estación meteorológica utiliza una serie de sensores para tomar datos de la
 - Velocidad del viento: La velocidad del viento se mide con un encoder conectado por medio de un eje a una veleta que gira con el viento. Con el encoder se cuentan los pulsos y a partir de este dato se obtiene la velocidad a la cual gira el eje para posteriormente hacer una conversión a velocidad lineal y obtener el nuestra variable deseada.
 ### Comunicación con el servidor
 ![](https://image.ibb.co/bXnUXm/how_ELKworks.png)
+- Logstash: Un agente de recogida de logs en nuestras aplicaciones.
+
+- Elasticsearch: Una base de datos donde almacenar, indexar y buscar los eventos de log de las aplicaciones.
+
+- Kibana: Una aplicación frontend donde los usuarios puedan consultar los eventos más interesantes y estar informados de cualquier incidencia.
 ### Comunicación con los sensores
 ![](https://image.ibb.co/iZ2rdR/SPI.png)
