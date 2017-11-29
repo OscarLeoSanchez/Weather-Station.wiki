@@ -93,4 +93,24 @@ _[Aquí](https://logz.io/learn/complete-guide-elk-stack/) se puede obtener más 
 
 ### Comunicación con los sensores
 ![](https://image.ibb.co/iZ2rdR/SPI.png)
-__
+
+## ChibiOS
+ChibiOs es un sistema operativo en tiempo real ( RTOS ), destinado a atender las solicitudes de aplicaciones en tiempo real y por lo tanto debe ser capaz de procesar los datos de bucle y por lo general sin los retrasos o cuellos de botella.
+Este OS está diseñada para aplicaciones profundamente arraigadas en tiempo real, donde la eficiencia y la ejecución de código compacto son requisitos importantes. Este RTOS se caracteriza por su alta potabilidad, tamaño compacto  sobre todo, por su arquitectura optimizada para la conmutación de contexto de procesos extremadamente eficiente.
+![CHIBIO](https://image.ibb.co/jvfQaG/Capture.png)
+
+### ICU
+Este módulo implementa un controlador genérico de UCI (unidad de captura de entrada)
+La siguiente figura muestra la máquina de estados del módulo.
+
+![icu](http://chibios.sourceforge.net/html/dot_inline_dotgraph_11.png)
+
+Este controlador abstrae una unidad de captura de entrada genérica compuesta por:
+* Un preescalador de reloj.
+* Un contador ascendente principal.
+* Dos registros de captura activados por los bordes ascendentes y descendentes de la entrada muestreada.
+
+Después de la activación, la unidad de la UCI puede estar en uno de los siguientes estados en cualquier momento:
+* ICU_WAITING , esperando la primera señal de inicio.
+* ICU_ACTIVE , después de una señal de inicio.
+* ICU_IDLE , después de una señal de parada.
