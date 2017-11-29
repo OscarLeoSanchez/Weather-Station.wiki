@@ -2,10 +2,9 @@
 
 ![Logo](https://image.ibb.co/gigj2w/Logo.jpg)
 ## Descripción del producto
-![Estacion meteorologica](https://image.ibb.co/kBMBTR/estacion.png)
-
+![Estacion meteorologica](https://image.ibb.co/gD8dvG/1.png)
+Esta estación meteorológica de bajo costo permite al usuario estar enterado sobre las condiciones climáticas del ambiente en una determinada zona geográfica en tiempo real. Está desarrollada principalmente para la instalación en cultivos agrícola y así monitorizar las condiciones climáticas para tomar decisiones sobre el cultivo.
 ![](https://image.ibb.co/hhFzXm/overview1.png)
-Esta estación meteorológica de bajo costo para permite al usuario estar enterado sobre las condiciones climáticas del ambiente en una determinada zona geográfica en tiempo real. Está desarrollada principalmente para la instalación en cultivos agrícola y así monitorizar las condiciones climáticas para tomar decisiones sobre el cultivo.
 ### Visualización de los datos
 Se ofrece al usuario una interfaz de visualización por medio de gráficas de las variables de temperatura, humedad relativa del ambiente y radiación. Los datos que se visualizan en la plataforma están actualizados en tiempo real para permitir a los usuarios conocer las condiciones actuales y de estas variables climáticas, al igual que conocer el historial de las mismas.
 ## Introducción
