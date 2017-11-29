@@ -139,4 +139,7 @@ El controlador admite varios modos de conversión:
 
 En el mercado existen diferentes soluciones para poder realizar medición variables físicas, con la finalidad de controlar de irrigación de plantas y la cantidad de luz que reciben entre otras cosas pero muchas están limitadas por el costo junto con la poca posibilidad de acceder las diferentes variables de manera remota, con esto en mente se propuso un sistema de recolección de datos de manera inalámbrica que le facilite al agricultor el acceso a la información. Sin embargo se tienen algunas  limitaciones como son: en campo son la dificultad para encontrar un punto de acceso a internet en el sitio de cultivo, otra limitante es la exposición del producto a diferentes condiciones ambientales lo cual puede afectar su funcionamiento.
 
+###### diagrama de flujo del proyecto 
+https://photos.google.com/album/AF1QipMZktyEbCEiEjAIhHq-Hug8-r4sxjLTGw7o0CU
+
 
