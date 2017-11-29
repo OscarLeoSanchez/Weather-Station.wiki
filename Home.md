@@ -68,16 +68,26 @@ Dado que la idea principal del proyecto es hacer una estación meteorológica de
 A partir de la corriente generada por la celda en corto circuito, se puede obtener una buena estimación de la radiación con un error inferior al 5% en comparación con los datos obtenidos con un piranometro. Para utilizar la celda como sensor, primero se realizó una caracterización de la celda midiendo la corriente de corto circuito y registrando simultaneamente los datos de irradiancia medidos por un piranometro. La siguiente figura muestra  los datos medidos en la calibración y la relación entre los dos valores.
 ![medicion](https://image.ibb.co/kxTvaG/relacion.png)
 ![relacion](https://image.ibb.co/i5yvaG/celda_Carac.png)
-### Comunicación con el servidor
-![](https://image.ibb.co/bXnUXm/how_ELKworks.png)
+
 
 Para medir la corriente en corto circuito se utiliza una resistencia shunt, esta resistencia debe ser de precisión para obtener una medida de tensión y a partir de ese dato obtener la corriente que circula por el circuito. Dado que la medida sensada en analógica, se debe utilizar un convertidor ADC que se implementa por medio de hardware. Esta conversión consiste de declarar un pin como entrada para estar leyendo la señal constantemente. La señal medida se toma como referencia a una tensión cero Vref(-) y a una tensión máxima Vref(+), al tomar el valor de tensión en el pin se le asigna un número entre 0 y un valor máximo que se puede obtener con la cantidad de bits que se tienen disponibles por el conversor.
+
 _[Aquí ](http://www.onmyphd.com/?p=analog.digital.converter) se puede consultar más información sobre la conversión ADC_
 
-- Logstash: Un agente de recogida de logs en nuestras aplicaciones.
+## Comunicación con el servidor
 
-- Elasticsearch: Una base de datos donde almacenar, indexar y buscar los eventos de log de las aplicaciones.
+Para la comunicación desde la Onion con con el servidor se utiliza un conjunto de herramientas conocidas como ELK. Son herramientas de código abierto que se combinan para crear una herramienta de administración de registros permitiendo la monitorización, consolidación y análisis de logs generados en múltiples servidores, estas herramientas son: ElasticSearch, Logstash y Kibana. También pueden ser utilizadas como herramientas independientes, pero la unión de todas ellas hace una combinación perfecta para la gestión de registros.
 
-- Kibana: Una aplicación frontend donde los usuarios puedan consultar los eventos más interesantes y estar informados de cualquier incidencia.
+ElasticSearch: Motor de búsquedas y análisis donde se almacenan los datos ya optimizados por la indexación, distribuido, tolerante a fallos y alta disponibilidad.
+
+Logstash: Lee los datos de diferentes fuentes simultáneamente, tratarlos en la medida que necesitemos para luego finalmente poder almacenarlos en este caso en ElasticSearch.
+
+Kibana: Permite Visualizar los datos que se encuentran almacenados en ElasticSearch, permitiendo dar forma a sus datos de manera personalizada, en pocas palabras, es la interfaz para la visualización y análisis de datos.
+
+La siguiente figura muestra el flujo información desde. Logstash toma los logs y los transforma según lo especificado por el usuario para ser almacenado en ElasticSearch y luego ser mostrados por kibana.
+ 
+![elk](https://dc722jrlp2zu8.cloudfront.net/media/django-summernote/2017-10-09/6d21d3cf-9676-41a6-9882-0d57db65ca14.jpg)
+
+
 ### Comunicación con los sensores
 ![](https://image.ibb.co/iZ2rdR/SPI.png)
