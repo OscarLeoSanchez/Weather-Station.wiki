@@ -33,7 +33,7 @@ Para el desarrollo de este proyecto se desarrollo un placa para comunicar el sis
 
 ## Descripción del funcionamiento
 
-![](https://image.ibb.co/kRtVNm/sta_Funcionamiento.png)
+![](https://image.ibb.co/iu8ghw/DIAGRAM.png)
 
 
  Los sensores se comunican con el STM32 por medio de un protocolo de comunicación,  este recibe la información o los datos de las diferentes variables medidas (Temperatura, humedad e irradiancia). Por medio de comunicación serial, el STM32 envía los datos recolectados al chip Omega2 donde son organizados y enviados a un servidos para ser mostrados a los usuarios.
@@ -95,9 +95,6 @@ La siguiente figura muestra el flujo información desde. Logstash toma los logs 
 
 
 _[Aquí](https://logz.io/learn/complete-guide-elk-stack/) se puede obtener más información sobre estas herramientas._
-
-### Comunicación con los sensores
-![](https://image.ibb.co/iZ2rdR/SPI.png)
 
 ## ChibiOS
 ChibiOs es un sistema operativo en tiempo real ( RTOS ), destinado a atender las solicitudes de aplicaciones en tiempo real y por lo tanto debe ser capaz de procesar los datos de bucle y por lo general sin los retrasos o cuellos de botella.
