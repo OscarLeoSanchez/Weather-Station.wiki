@@ -89,5 +89,8 @@ La siguiente figura muestra el flujo información desde. Logstash toma los logs 
 ![elk](https://dc722jrlp2zu8.cloudfront.net/media/django-summernote/2017-10-09/6d21d3cf-9676-41a6-9882-0d57db65ca14.jpg)
 
 
+_[Aquí](https://logz.io/learn/complete-guide-elk-stack/) se puede obtener más información sobre estas herramientas._
+
 ### Comunicación con los sensores
 ![](https://image.ibb.co/iZ2rdR/SPI.png)
+__
