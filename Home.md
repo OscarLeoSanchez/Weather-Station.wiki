@@ -8,9 +8,15 @@ Esta estación meteorológica de bajo costo permite al usuario estar enterado so
 
 ![](https://image.ibb.co/hhFzXm/overview1.png)
 
-### Visualización de los datos
+## Visualización de los datos
 
 Se ofrece al usuario una interfaz de visualización por medio de gráficas de las variables de temperatura, humedad relativa del ambiente y radiación. Los datos que se visualizan en la plataforma están actualizados en tiempo real para permitir a los usuarios conocer las condiciones actuales y de estas variables climáticas, al igual que conocer el historial de las mismas.
+### Temperatura
+![T](https://image.ibb.co/c8QcNw/TEMP.png)
+## Humedad
+![hum](https://image.ibb.co/faUhpb/HUMEDAD.png)
+### Irradiancia
+![irr](https://image.ibb.co/bX4Xpb/RADIACION.png)
 
 ## Introducción
 
