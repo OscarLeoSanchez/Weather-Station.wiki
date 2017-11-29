@@ -62,11 +62,12 @@ Interpretación:
 * El ultimo byte es la suma de comprobación (checksum), resultante de sumar todos los bytes anteriores
 
 _[Aquí](http://embedded-lab.com/blog/measurement-of-temperature-and-relative-humidity-using-dht11-sensor-and-pic-microcontroller/) puede consultar más información sobre el sensor y el protocolo_
-### Funcionamiento de los sensores
-La estación meteorológica utiliza una serie de sensores para tomar datos de las diferentes variables.
-- Temperatura: Se utiliza el sensor BME280, este sensor funciona con protocolo SPI e I2C y mide tanto la temperatura, humedad y presión atmosférica.
-- Radiación: Dado que la idea principal del proyecto es hacer una estación meteorológica de bajo costo, pero debido a los altos costos en los sensores que miden la radiación, se va a utilizar una celda fotovoltaica. A partir de la corriente generada por la celda en corto circuito, se puede obtener una buena estimación de la radiación con un error inferior al 5% en comparación con los datos obtenidos con un piranometro.
-- Velocidad del viento: La velocidad del viento se mide con un encoder conectado por medio de un eje a una veleta que gira con el viento. Con el encoder se cuentan los pulsos y a partir de este dato se obtiene la velocidad a la cual gira el eje para posteriormente hacer una conversión a velocidad lineal y obtener el nuestra variable deseada.
+
+### Sensor de irradiancia
+Dado que la idea principal del proyecto es hacer una estación meteorológica de bajo costo, pero actualmente en el mercado los sensores que permiten medir la irradiancia tienen altos costos. Se ha decidido utilizar una celda fotovoltaica como reeplazo a estos sensotes.
+A partir de la corriente generada por la celda en corto circuito, se puede obtener una buena estimación de la radiación con un error inferior al 5% en comparación con los datos obtenidos con un piranometro. Para utilizar la celda como sensor, primero se realizó una caracterización de la celda midiendo la corriente de corto circuito y registrando simultaneamente los datos de irradiancia medidos por un piranometro. La siguiente figura muestra  los datos medidos en la calibración y la relación entre los dos valores.
+![medicion](https://image.ibb.co/kxTvaG/relacion.png)
+![relacion](https://image.ibb.co/i5yvaG/celda_Carac.png)
 ### Comunicación con el servidor
 ![](https://image.ibb.co/bXnUXm/how_ELKworks.png)
 - Logstash: Un agente de recogida de logs en nuestras aplicaciones.
