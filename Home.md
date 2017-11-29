@@ -134,3 +134,9 @@ El controlador admite varios modos de conversión:
 * One Shot: el controlador realiza una conversión de grupo único y luego se detiene.
 * Linear Buffer: el controlador realiza una serie de conversiones grupales y luego se detiene. Este modo es como una conversión de una toma repetida N veces, el puntero del búfer aumenta después de cada conversión. 
 * Circular Buffer: al igual que el modo lineal, pero la operación no se detiene cuando se llena el buffer, se reinicia automáticamente con el puntero del buffer envolviendo la base del buffer.
+
+### Posibilidades de fallo y comparacion con otros sitemas actuales
+
+En el mercado existen diferententes soluciones para poder realizar medicion variables fisicas, con la finalidad de controlar de irrigacion de plantas y la cantidad de luz que reciben entre otras cosas pero muchas estan limitadas por el costo junto con la poca posibilidad de acceder las diferentes variables de manera remota, con esto en mente se propuso un sistema de recoleccion de datos de manera inalambrica que le facilite al agricultor el acceso a la informacion.Sinembargo se tienen algunas  limitaciones como son: en campo son la dificultad para encontrar un punto de acceso a internet en el sitio de cultivo, otra limitante es la exposicion del producto a diferentes condiciones ambientales lo cual puede afectar su funcionamiento.
+
+
