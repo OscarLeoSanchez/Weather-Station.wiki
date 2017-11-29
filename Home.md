@@ -40,10 +40,28 @@ Gracias al chip OMEGA2 con el que cuenta la estación, es posible el intercambio
 
 
  Los sensores se comunican con el STM32 por medio de un protocolo de comunicación,  este recibe la información o los datos de las diferentes variables medidas (Temperatura, humedad e irradiancia). Por medio de comunicación serial, el STM32 envía los datos recolectados al chip Omega2 donde son organizados y enviados a un servidos para ser mostrados a los usuarios.
+
 ### Sensor DTH11 
+
 ![DTH11](https://image.ibb.co/cQdQ9b/DHT11_Sensor1.jpg)
+
 Este sensor no utiliza una interfaz serial estándar como I2C, SPI o OneWire, si no que requiere su propio protocolo para comunicarse a través de un solo hilo. Es un protocolo es simple que puede ser implementado usando los pines de I/O en un 
  en cualquier dispositivo.
+
+ Se inicia la comunicación con el DHT11 manteniendo la linea de datos en estado bajo durante al menos 18 ms. Luego el DHT11 envía una respuesta con un pulso a nivel bajo de 80 uS y luego deja “flotar” la linea de datos por otros 80 uS. La siguiente figura, se aprecian tanto el pulso enviado por el STM (color rojo) y la respuesta del sensor (color azul).
+
+![Protocolo](https://www.geekfactory.mx/wp-content/uploads/2013/07/dht11_sensor_protocolo_inicio.jpg)
+Los datos binarios se codifican según la longitud del pulso alto. Todos los bits comienzan con un pulso bajo de 50 uS, luego viene un pulso alto que varía según el estado lógico o el valor del bit que el DHT11 desea transmitir. Se utilizan pulsos de 26-28 micro-segundos para un 0 y pulsos de 70 micro-segundos para un 1 y se repiten hasta un total de 40 bits.
+
+Interpretación:
+* Se transmiten 40 bits (5 bytes) en total
+* El primer byte que recibimos es la parte entera de la humedad relativa (RH)
+* El segundo byte es la parte decimal de la humedad relativa que para este sensor es 0.
+* El tercer byte es la parte entera de la temperatura.
+* El cuarto byte es la parte decimal de la temperatura, también es 0 en este sensor.
+* El ultimo byte es la suma de comprobación (checksum), resultante de sumar todos los bytes anteriores
+
+_[Aquí](http://embedded-lab.com/blog/measurement-of-temperature-and-relative-humidity-using-dht11-sensor-and-pic-microcontroller/) puede consultar más información sobre el sensor y el protocolo_
 ### Funcionamiento de los sensores
 La estación meteorológica utiliza una serie de sensores para tomar datos de las diferentes variables.
 - Temperatura: Se utiliza el sensor BME280, este sensor funciona con protocolo SPI e I2C y mide tanto la temperatura, humedad y presión atmosférica.
