@@ -119,3 +119,10 @@ Este módulo implementa un controlador genérico ADC (convertidor analógico a d
 
 ![ADC](http://chibios.sourceforge.net/html/dot_inline_dotgraph_6.png)
 
+Modos de conversión ADC
+
+El controlador admite varios modos de conversión:
+
+* One Shot: el controlador realiza una conversión de grupo único y luego se detiene.
+* Linear Buffer: el controlador realiza una serie de conversiones grupales y luego se detiene. Este modo es como una conversión de una toma repetida N veces, el puntero del búfer aumenta después de cada conversión. 
+* Circular Buffer: al igual que el modo lineal, pero la operación no se detiene cuando se llena el buffer, se reinicia automáticamente con el puntero del buffer envolviendo la base del buffer.
