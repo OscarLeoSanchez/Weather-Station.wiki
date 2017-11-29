@@ -3,26 +3,47 @@
 ![Logo](https://image.ibb.co/gigj2w/Logo.jpg)
 ## Descripción del producto
 ![Estacion meteorologica](https://image.ibb.co/gD8dvG/1.png)
+
 Esta estación meteorológica de bajo costo permite al usuario estar enterado sobre las condiciones climáticas del ambiente en una determinada zona geográfica en tiempo real. Está desarrollada principalmente para la instalación en cultivos agrícola y así monitorizar las condiciones climáticas para tomar decisiones sobre el cultivo.
+
 ![](https://image.ibb.co/hhFzXm/overview1.png)
+
 ### Visualización de los datos
+
 Se ofrece al usuario una interfaz de visualización por medio de gráficas de las variables de temperatura, humedad relativa del ambiente y radiación. Los datos que se visualizan en la plataforma están actualizados en tiempo real para permitir a los usuarios conocer las condiciones actuales y de estas variables climáticas, al igual que conocer el historial de las mismas.
+
 ## Introducción
+
 Con el avance de la tecnología y  la necesidad de las personas de conocer el comportamiento de muchas variables físicas  permitan tomar decisiones sobre algún tema de su interés.  Se ha desarrollado este proyecto inicialmente con fines agrícolas para que las personas interesadas en este campo, puedan conocer no solo las condiciones  climáticas actuales, si no que a partir de los registros que se encuentran disponibles en la plataforma, se puedan desarrollar patrones climáticos que permitan a los usuarios obtener ventajas de estos.
 
 Este proyecto tiene como finalidad medir  variables físicas (temperatura, humedad y radiación) para desarrollar un sistema que permita prever las condiciones meteorológicas para el uso en diferentes ámbitos como la agricultura, la meteorología, entre otros. La principal ventaja frente a otros sistemas actuales del mercado es el bajo costo ya que los estaciones meteorólogas actuales  tienen un alto costo comercial.
 
 # Datos Técnicos
+
 En esta sesión se describe el funcionamiento técnico del la estación meteorológica, con los respectivos diagramas, comunicación utilizada y descripción del proceso de desarrollo.
+## Componentes utilizados
+
+Para el desarrollo de este proyecto se desarrollo un placa para comunicar el sistema embebido con un procesador alterno, los componentes utilizados para el desarrollo del proyecto son:
+*  Un chip omega2++
+*  Un procesador STM32
+*  Senor de temperatura y humeda DTH11
+*  Una celda fotovoltaica  como sensor de irradiancia
+*  La programación se realizó en ChibiOS
+ 
 ## Comunicación
+
 Gracias al chip OMEGA2 con el que cuenta la estación, es posible el intercambio de información con la red ya que este dispositivo cuenta con un módulo wifi que permite crear un hosting para almacenar información y acceder a esta desde cualquier lugar del mundo con una conexión a internet.
 
-## Funcionamiento
+### Descripción del funcionamiento
 
 ![](https://image.ibb.co/kRtVNm/sta_Funcionamiento.png)
 
-### Descripción
- Los diferentes sensores se comunican con el STM32 el cual recibe la información o los datos de las diferentes variables medidas (Temperatura, humedad, presión, radiación y velocidad del viento). Por medio de comunicación serial, el STM32 envía los datos recolectados al chip OMEGA2 donde son organizados y enviados a un servidos para ser mostrados a los usuarios.
+
+ Los sensores se comunican con el STM32 por medio de un protocolo de comunicación,  este recibe la información o los datos de las diferentes variables medidas (Temperatura, humedad e irradiancia). Por medio de comunicación serial, el STM32 envía los datos recolectados al chip Omega2 donde son organizados y enviados a un servidos para ser mostrados a los usuarios.
+### Sensor DTH11 
+![DTH11](https://image.ibb.co/cQdQ9b/DHT11_Sensor1.jpg)
+Este sensor no utiliza una interfaz serial estándar como I2C, SPI o OneWire, si no que requiere su propio protocolo para comunicarse a través de un solo hilo. Es un protocolo es simple que puede ser implementado usando los pines de I/O en un 
+ en cualquier dispositivo.
 ### Funcionamiento de los sensores
 La estación meteorológica utiliza una serie de sensores para tomar datos de las diferentes variables.
 - Temperatura: Se utiliza el sensor BME280, este sensor funciona con protocolo SPI e I2C y mide tanto la temperatura, humedad y presión atmosférica.
