@@ -70,6 +70,10 @@ A partir de la corriente generada por la celda en corto circuito, se puede obten
 ![relacion](https://image.ibb.co/i5yvaG/celda_Carac.png)
 ### Comunicación con el servidor
 ![](https://image.ibb.co/bXnUXm/how_ELKworks.png)
+
+Para medir la corriente en corto circuito se utiliza una resistencia shunt, esta resistencia debe ser de precisión para obtener una medida de tensión y a partir de ese dato obtener la corriente que circula por el circuito. Dado que la medida sensada en analógica, se debe utilizar un convertidor ADC que se implementa por medio de hardware. Esta conversión consiste de declarar un pin como entrada para estar leyendo la señal constantemente. La señal medida se toma como referencia a una tensión cero Vref(-) y a una tensión máxima Vref(+), al tomar el valor de tensión en el pin se le asigna un número entre 0 y un valor máximo que se puede obtener con la cantidad de bits que se tienen disponibles por el conversor.
+_[Aquí ](http://www.onmyphd.com/?p=analog.digital.converter) se puede consultar más información sobre la conversión ADC_
+
 - Logstash: Un agente de recogida de logs en nuestras aplicaciones.
 
 - Elasticsearch: Una base de datos donde almacenar, indexar y buscar los eventos de log de las aplicaciones.
