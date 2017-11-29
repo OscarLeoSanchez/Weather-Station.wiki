@@ -12,11 +12,11 @@ Esta estación meteorológica de bajo costo permite al usuario estar enterado so
 
 Se ofrece al usuario una interfaz de visualización por medio de gráficas de las variables de temperatura, humedad relativa del ambiente y radiación. Los datos que se visualizan en la plataforma están actualizados en tiempo real para permitir a los usuarios conocer las condiciones actuales y de estas variables climáticas, al igual que conocer el historial de las mismas.
 ### Temperatura
-![T](https://image.ibb.co/c8QcNw/TEMP.png)
+![T](https://image.ibb.co/cgmhpb/temp.png)
 ## Humedad
-![hum](https://image.ibb.co/faUhpb/HUMEDAD.png)
+![hum](https://image.ibb.co/kDov9b/humedad.png)
 ### Irradiancia
-![irr](https://image.ibb.co/bX4Xpb/RADIACION.png)
+![irr](https://image.ibb.co/iKpVaG/irradi.png)
 
 ## Introducción
 
