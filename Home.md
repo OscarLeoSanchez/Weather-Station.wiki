@@ -99,8 +99,8 @@ ChibiOs es un sistema operativo en tiempo real ( RTOS ), destinado a atender las
 Este OS está diseñada para aplicaciones profundamente arraigadas en tiempo real, donde la eficiencia y la ejecución de código compacto son requisitos importantes. Este RTOS se caracteriza por su alta potabilidad, tamaño compacto  sobre todo, por su arquitectura optimizada para la conmutación de contexto de procesos extremadamente eficiente.
 ![CHIBIO](https://image.ibb.co/jvfQaG/Capture.png)
 
-### ICU
-Este módulo implementa un controlador genérico de UCI (unidad de captura de entrada)
+### ICU DRIVER
+Este módulo implementa un controlador genérico de UCI (unidad de captura de entrada. 
 La siguiente figura muestra la máquina de estados del módulo.
 
 ![icu](http://chibios.sourceforge.net/html/dot_inline_dotgraph_11.png)
@@ -110,7 +110,12 @@ Este controlador abstrae una unidad de captura de entrada genérica compuesta po
 * Un contador ascendente principal.
 * Dos registros de captura activados por los bordes ascendentes y descendentes de la entrada muestreada.
 
-Después de la activación, la unidad de la UCI puede estar en uno de los siguientes estados en cualquier momento:
+Después de la activación, la unidad de la ICU puede estar en uno de los siguientes estados en cualquier momento:
 * ICU_WAITING , esperando la primera señal de inicio.
 * ICU_ACTIVE , después de una señal de inicio.
 * ICU_IDLE , después de una señal de parada.
+### ADC DRIVER
+Este módulo implementa un controlador genérico ADC (convertidor analógico a digital) que admite una variedad de modos de búfer y conversión. La siguiente figura muestra la maquina de estados del módulo.
+
+![ADC](http://chibios.sourceforge.net/html/dot_inline_dotgraph_6.png)
+
