@@ -30,16 +30,21 @@ Para el desarrollo de este proyecto se desarrollo un placa para comunicar el sis
 *  Una celda fotovoltaica  como sensor de irradiancia
 *  La programación se realizó en ChibiOS
  
-## Comunicación
 
-Gracias al chip OMEGA2 con el que cuenta la estación, es posible el intercambio de información con la red ya que este dispositivo cuenta con un módulo wifi que permite crear un hosting para almacenar información y acceder a esta desde cualquier lugar del mundo con una conexión a internet.
-
-### Descripción del funcionamiento
+## Descripción del funcionamiento
 
 ![](https://image.ibb.co/kRtVNm/sta_Funcionamiento.png)
 
 
  Los sensores se comunican con el STM32 por medio de un protocolo de comunicación,  este recibe la información o los datos de las diferentes variables medidas (Temperatura, humedad e irradiancia). Por medio de comunicación serial, el STM32 envía los datos recolectados al chip Omega2 donde son organizados y enviados a un servidos para ser mostrados a los usuarios.
+
+### Comunicación
+
+Gracias al chip OMEGA2 con el que cuenta la estación, es posible el intercambio de información con la red ya que este dispositivo cuenta con un módulo wifi que permite crear un hosting para almacenar información y acceder a esta desde cualquier lugar del mundo con una conexión a internet. 
+
+La siguiente figura muestra la un diagrama general de la comunicación entre los sensores y el STM32.
+
+![](https://image.ibb.co/g9Wnpb/sensores.png)
 
 ### Sensor DTH11 
 
