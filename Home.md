@@ -1,6 +1,8 @@
 # **WEATHER STATION**
 ![Estacion meteorologica](https://image.ibb.co/kBMBTR/estacion.png)
+
 ## Descripción del producto
+
 ![](https://image.ibb.co/hhFzXm/overview1.png)
 Esta estación meteorológica de bajo costo para permite al usuario estar enterado sobre las condiciones climáticas del ambiente en una determinada zona geográfica en tiempo real. Está desarrollada principalmente para la instalación en cultivos agrícola y así monitorizar las condiciones climáticas para tomar decisiones sobre el cultivo.
 
